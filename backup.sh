@@ -48,3 +48,4 @@ if [[ ! -d "./projects" ]]; then
 fi
 
 tar cf "${FILE}.tar.bz2" --use-compress-prog=pbzip2 "./projects/"
+echo "Saved backup to '${FILE}.tar.bz2'"
