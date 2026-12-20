@@ -3,7 +3,7 @@ services:
     build:
       context: .
       args:
-        - JAVA_VERSION=26
+        - JAVA_VERSION=27
         - SPIGOT_VERSION=26.4.1
         - PING_SHUTDOWN_VERSION=latest
         - EULA=false
