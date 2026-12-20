@@ -7,7 +7,7 @@
 #Config defaults
 BACKUP_NAME="Minecraft-Server"
 BACKUP_PATH="./backups"
-VERSION="26.3.0"
+VERSION="26.4.1"
 
 #Create the config file if missing
 CONFIG_PATH="./backup-config"
