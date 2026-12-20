@@ -47,5 +47,6 @@ if [[ ! -d "./projects" ]]; then
   exit
 fi
 
+echo "Backing up to '${FILE}.tar.bz2'..."
 tar cf "${FILE}.tar.bz2" --use-compress-prog=pbzip2 "./projects/"
 echo "Saved backup to '${FILE}.tar.bz2'"
